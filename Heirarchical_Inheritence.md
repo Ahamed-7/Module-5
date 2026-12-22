@@ -1,4 +1,4 @@
-<img width="1344" height="756" alt="5af25a0b-fe0a-4a14-ad28-a87a60f5f15f" src="https://github.com/user-attachments/assets/731c90ad-db92-4c3d-a19e-2cf13efde13b" /># Hierarchical Inheritance in Python
+
 
 This Python project demonstrates **Hierarchical Inheritance** using a base class `Details` and two derived classes `Employee` and `Patient`. The program collects and displays details for both employees and patients.
 
